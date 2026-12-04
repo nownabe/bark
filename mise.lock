@@ -81,7 +81,7 @@ url = "https://github.com/direnv/direnv/releases/download/v2.38.2/direnv.darwin-
 url_api = "https://api.github.com/repos/direnv/direnv/releases/assets/627455432"
 
 [[tools."aqua:nodejs/node"]]
-version = "26.13.1"
+version = "26.14.0"
 backend = "aqua:nodejs/node"
 
 [tools."aqua:nodejs/node"."platforms.linux-arm64"]
