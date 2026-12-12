@@ -11,7 +11,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: nownabe/workflows/.github/workflows/pr.yaml@61479ab352f44180bef4dd8a4d9c19eb68dccb1a # v2.0.4
+    uses: nownabe/workflows/.github/workflows/pr.yaml@8b4dd42612861a9ba2b34d8c19b3245042d8cef4 # v2.2.0
 
   filter:
     name: Filter
